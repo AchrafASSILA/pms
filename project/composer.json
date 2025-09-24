@@ -1,0 +1,7 @@
+{
+    "require": {
+        "smarty/smarty": "^5.5",
+        "respect/validation": "^2.2",
+        "illuminate/database": "^8.83"
+    }
+}

@@ -1,0 +1,97 @@
+# Patient Management System
+
+A simple patient management system built with PHP, Smarty, and Eloquent ORM. It allows managing patients, including creating, updating, deleting, and listing records, with photo uploads and input validation.
+
+---
+
+## Requirements
+
+- PHP >= 7.4  
+- Composer  
+- Node.js & NPM  
+- MySQL  
+
+---
+
+## Project Structure
+
+MIB/
+    project/
+    │
+    ├─ public/ # Publicly accessible folder (index.php, assets)
+    ├─ src/ # Application source code
+    │ ├─ controllers/ # Controllers
+    │ ├─ models/ # Eloquent models
+    │ ├─ helpers/ # Helper classes
+    ├─ templates/ # Smarty templates
+    ├─ templates_c/ # Compiled Smarty 
+    ├─ config.php # Local environment configuration
+    ├─ composer.json
+    ├─ package.json
+│ docker-compose.yml
+└─ Dockerfile
+
+
+
+
+
+---
+
+## Quick Start
+
+### Running Without Docker
+
+1. Install PHP 7.4.  
+2. Navigate to the project folder and install dependencies:
+
+```bash
+composer install
+npm install
+
+Create a MySQL database named patient_db.
+
+Update your local configuration in config.php (database host, username, password).
+
+Import the patient.sql into your DB
+
+
+
+
+---
+
+
+### Running with Docker
+
+docker-compose up -d --build
+composer install
+npm install
+
+
+Create a MySQL database (e.g., patient_db).
+
+Make sure config.php matches the Docker database configuration.
+
+
+
+-------------------------------------------------------------------
+Packages & Libraries Used
+
+| Package               | Purpose                                |
+| --------------------- | -------------------------------------- |
+| `smarty/smarty`       | Template engine for rendering views    |
+| `respect/validation`  | Input validation library               |
+| `illuminate/database` | ORM (Eloquent) for database operations |
+
+
+
+
+
+
+
+Notes
+
+Ensure the public/uploads folder is writable to store patient photos.
+
+Validation messages are field-specific for better user feedback.
+
+The project uses Eloquent MVC for cleaner architecture

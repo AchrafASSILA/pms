@@ -1,0 +1,13 @@
+# Node modules
+project/node_modules/
+
+# Composer vendor folder
+project/vendor/
+
+# Smarty compiled templates and cache
+project/templates_c/
+
+
+
+
+

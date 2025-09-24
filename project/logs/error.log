@@ -1,0 +1,45 @@
+[2025-09-24 10:03:15] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'sss' in 'field list' in /var/www/html/src/controllers/PatientsController.php on line 24
+Stack trace:
+#0 /var/www/html/src/controllers/PatientsController.php(24): PDO->query('SELECT sss FROM...')
+#1 /var/www/html/public/index.php(39): PatientsController->index()
+#2 {main}
+
+[2025-09-24 10:32:31] Syntax error in template "file:patients/index.tpl"  on line 19 "{exit($flash)}" unknown modifier 'exit' in /var/www/html/templates/patients/index.tpl on line 19
+Stack trace:
+#0 /var/www/html/vendor/smarty/smarty/src/Compile/ModifierCompiler.php(74): Smarty\Compiler\Template->trigger_template_error('unknown modifie...', 19, true)
+#1 /var/www/html/vendor/smarty/smarty/src/Compiler/Template.php(498): Smarty\Compile\ModifierCompiler->compile(Array, Object(Smarty\Compiler\Template), Array)
+#2 /var/www/html/vendor/smarty/smarty/src/Compiler/Template.php(1383): Smarty\Compiler\Template->compileModifier(Array, '$_smarty_tpl->g...')
+#3 /var/www/html/vendor/smarty/smarty/src/Parser/TemplateParser.php(2851): Smarty\Compiler\Template->compileModifierInExpression('exit', Array)
+#4 /var/www/html/vendor/smarty/smarty/src/Parser/TemplateParser.php(3029): Smarty\Parser\TemplateParser->yy_r156()
+#5 /var/www/html/vendor/smarty/smarty/src/Parser/TemplateParser.php(3124): Smarty\Parser\TemplateParser->yy_reduce(156)
+#6 /var/www/html/vendor/smarty/smarty/src/Compiler/Template.php(1268): Smarty\Parser\TemplateParser->doParse(13, '}')
+#7 /var/www/html/vendor/smarty/smarty/src/Compiler/Template.php(437): Smarty\Compiler\Template->doCompile('{include file="...', true)
+#8 /var/www/html/vendor/smarty/smarty/src/Compiler/Template.php(359): Smarty\Compiler\Template->compileTemplateSource(Object(Smarty\Template))
+#9 /var/www/html/vendor/smarty/smarty/src/Template/Compiled.php(213): Smarty\Compiler\Template->compileTemplate(Object(Smarty\Template))
+#10 /var/www/html/vendor/smarty/smarty/src/Template/Compiled.php(190): Smarty\Template\Compiled->doCompile(Object(Smarty\Template))
+#11 /var/www/html/vendor/smarty/smarty/src/Template/Compiled.php(143): Smarty\Template\Compiled->compileAndWrite(Object(Smarty\Template))
+#12 /var/www/html/vendor/smarty/smarty/src/Template/Compiled.php(101): Smarty\Template\Compiled->compileAndLoad(Object(Smarty\Template))
+#13 /var/www/html/vendor/smarty/smarty/src/Template.php(180): Smarty\Template\Compiled->render(Object(Smarty\Template))
+#14 /var/www/html/vendor/smarty/smarty/src/Template.php(655): Smarty\Template->render(false, 1)
+#15 /var/www/html/vendor/smarty/smarty/src/Template.php(594): Smarty\Template->_execute(1)
+#16 /var/www/html/vendor/smarty/smarty/src/Smarty.php(2135): Smarty\Template->display()
+#17 /var/www/html/src/controllers/PatientsController.php(29): Smarty\Smarty->display('patients/index....')
+#18 /var/www/html/public/index.php(43): PatientsController->index()
+#19 {main}
+
+[2025-09-24 10:51:51] SQLSTATE[HY000] [2002] Connection refused (SQL: select * from `patients` order by `id` desc) in /var/www/html/vendor/illuminate/database/Connection.php on line 712
+Stack trace:
+#0 /var/www/html/vendor/illuminate/database/Connection.php(784): Illuminate\Database\Connection->runQueryCallback('select * from `...', Array, Object(Closure))
+#1 /var/www/html/vendor/illuminate/database/Connection.php(764): Illuminate\Database\Connection->tryAgainIfCausedByLostConnection(Object(Illuminate\Database\QueryException), 'select * from `...', Array, Object(Closure))
+#2 /var/www/html/vendor/illuminate/database/Connection.php(675): Illuminate\Database\Connection->handleQueryException(Object(Illuminate\Database\QueryException), 'select * from `...', Array, Object(Closure))
+#3 /var/www/html/vendor/illuminate/database/Connection.php(376): Illuminate\Database\Connection->run('select * from `...', Array, Object(Closure))
+#4 /var/www/html/vendor/illuminate/database/Query/Builder.php(2414): Illuminate\Database\Connection->select('select * from `...', Array, true)
+#5 /var/www/html/vendor/illuminate/database/Query/Builder.php(2402): Illuminate\Database\Query\Builder->runSelect()
+#6 /var/www/html/vendor/illuminate/database/Query/Builder.php(2936): Illuminate\Database\Query\Builder->Illuminate\Database\Query\{closure}()
+#7 /var/www/html/vendor/illuminate/database/Query/Builder.php(2403): Illuminate\Database\Query\Builder->onceWithColumns(Array, Object(Closure))
+#8 /var/www/html/vendor/illuminate/database/Eloquent/Builder.php(625): Illuminate\Database\Query\Builder->get(Array)
+#9 /var/www/html/vendor/illuminate/database/Eloquent/Builder.php(609): Illuminate\Database\Eloquent\Builder->getModels(Array)
+#10 /var/www/html/src/controllers/PatientsController.php(23): Illuminate\Database\Eloquent\Builder->get()
+#11 /var/www/html/public/index.php(43): PatientsController->index()
+#12 {main}
+
